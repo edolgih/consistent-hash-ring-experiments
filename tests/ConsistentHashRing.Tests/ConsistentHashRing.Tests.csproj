@@ -21,7 +21,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-	  <ProjectReference Include="..\ConsistentHashRing\ConsistentHashRing.csproj" />
+	  <ProjectReference Include="..\..\src\ConsistentHashRing\ConsistentHashRing.csproj" />
 	</ItemGroup>
 
 </Project>

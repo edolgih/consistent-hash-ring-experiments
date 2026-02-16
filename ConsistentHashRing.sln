@@ -1,8 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsistentHashRing", "ConsistentHashRing\ConsistentHashRing.csproj", "{64E38B54-100F-4A0F-AFC5-78C3BDCD51A3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsistentHashRing", "src\ConsistentHashRing\ConsistentHashRing.csproj", "{64E38B54-100F-4A0F-AFC5-78C3BDCD51A3}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsistentHashRing.Tests", "ConsistentHashRing.Tests\ConsistentHashRing.Tests.csproj", "{F7C85276-ADEB-496D-A3A9-9AA73ED21736}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsistentHashRing.Tests", "tests\ConsistentHashRing.Tests\ConsistentHashRing.Tests.csproj", "{F7C85276-ADEB-496D-A3A9-9AA73ED21736}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
