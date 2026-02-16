@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsistentHashRing", "ConsistentHashRing\ConsistentHashRing.csproj", "{64E38B54-100F-4A0F-AFC5-78C3BDCD51A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsistentHashRing.Tests", "ConsistentHashRing.Tests\ConsistentHashRing.Tests.csproj", "{F7C85276-ADEB-496D-A3A9-9AA73ED21736}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64E38B54-100F-4A0F-AFC5-78C3BDCD51A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64E38B54-100F-4A0F-AFC5-78C3BDCD51A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64E38B54-100F-4A0F-AFC5-78C3BDCD51A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64E38B54-100F-4A0F-AFC5-78C3BDCD51A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7C85276-ADEB-496D-A3A9-9AA73ED21736}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7C85276-ADEB-496D-A3A9-9AA73ED21736}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7C85276-ADEB-496D-A3A9-9AA73ED21736}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7C85276-ADEB-496D-A3A9-9AA73ED21736}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
